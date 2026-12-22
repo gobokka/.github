@@ -10,6 +10,7 @@ Bokka is a lightweight CRM for founders, recruiters and sellers who do business 
 
 Connect Bokka over MCP and ask your assistant to triage your inbox, draft follow-ups or brief you on someone before a call. Drafts wait in Bokka. You send every message yourself.
 
+- [Skills](https://github.com/gobokka/skills): 15 ready-made jobs, installed with `npx skills add gobokka/skills`
 - [Bokka MCP](https://gobokka.com/features/mcp)
 - [Docs](https://gobokka.com/docs)
 
